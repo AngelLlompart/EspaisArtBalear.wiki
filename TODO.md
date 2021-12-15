@@ -1,12 +1,3 @@
-# Fer una classe user i una taula a la base de dades, fer un dialog per a fer un registre(contrasenya cifrada a la base de dades), un altre per login, en el login posar botons per a fer registre si no tens compte o per si t’has oblidat la contrasenya, enviar mail(cercar internet).
-# Crear un boolean per a administrador/no-administrador. Per al no-admin bloquear o ocultar coses.
-# Crear les taules de espais, comentaris i imatges en la base de dades amb les dades per defecte.
-# No admins- poden consultar espais (fer un read) i fer comentaris (insert comentaris), per tant crear button per a agregar comentaris
-# Admins poden insertar, modificar espais i ocultar-los o fer que es mostrin. Per a fer això darrer, afegir un nou atribut a la base de dades de tipus boolean anomenat Obert, i al READ fer un select where Obert = true;
-# Els usuaris poden veure i canviar les seves dades (excepte el email), també poden eliminar el compte.
-# S’ha de fer un search per als espais (empleant where a la query amb les dades emplenades)
-# A l’hora de inicialitzar dades, canviar U
-
 ## Tots:
 Hem creat un projecte amb maven, cadascú ha afegit les dependències i l’hem vinculat amb una base de dades. Hem creat per començar una llista de classes per a començar a treballar. Primer ens posam a treballar sobre el registre i login, creant una classe users i una taula a la base de dades
 
