@@ -17,3 +17,7 @@ Implementada funció de register, si l’usuari o el correu nou ja existeix, no 
 
 ## Àngel (19/12/2021, 22/12/2021) total: 3,5hores
 He realitzar el panel de insert, pot insertar un nou espai i té control d'errors necessari. També he introduït al dataAccess la connexió per a insertar els espais (insertEspais). 
+
+## Jaume (22/12/2021) total: 6 hores 
+Finalitzada la funcionalitat register, crea un usuari nou i li envia un correu per canviar la contrasenya, per validar que ha estat ell que ho ha volgut canviar.
+Creada una nova classe per poder accedir-hi desde dues funcionalitats, Register i ForgotPassword(DRY).
