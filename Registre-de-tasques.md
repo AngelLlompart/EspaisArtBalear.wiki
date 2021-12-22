@@ -15,3 +15,5 @@ He realitzat la connexió amb la taula d’Espais per a poder llegir les dades, 
 ## Jaume:
 Implementada funció de register, si l’usuari o el correu nou ja existeix, no deixa afegir el nou usuari, surt un Dialog amb el missatge d’error corresponent.
 
+## Àngel (19/12/2021, 22/12/2021) total: 3,5hores
+He realitzar el panel de insert, pot insertar un nou espai i té control d'errors necessari. També he introduït al dataAccess la connexió per a insertar els espais (insertEspais). 
