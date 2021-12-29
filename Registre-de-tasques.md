@@ -25,3 +25,6 @@ Creada una nova classe per poder accedir-hi desde dues funcionalitats, Register 
 ## Jaume (26/12/2021) total: 2 hores
 Interficie estandaritzada, tots els dialogs secundaris tenen el mateix tamany i els elements estan situats dins el mateix a la mateixa distància.
 Tots els dialogs situats al centre de la pantalla.
+
+## Angel (22/12/2021, 26/12/2021, 29/12/2021) total 8 hores
+Controlar errors en insert, implementades imatges, realitzada vinculació amb azure. Creat un ImageHelper per a no repetir-se amb les funcions necessaries per les iamtges. Creat un insert d'imatges i un visualitzar on de moment només es poden veure les imatges d'un espai.
