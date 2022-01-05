@@ -31,3 +31,6 @@ Controlar errors en insert, implementades imatges, realitzada vinculació amb az
 
 ## Àngel (02/01/2022) 3 hores
 Afegir per escriure i llegir comentaris, afegit una previsualització de l'espai en el read panel i un botó clear en el insert. Millorat el dry, he pasat el downloadImage tant del MainForm com del Visualitzar al ImageHelper.
+
+## Àngel (04/01/2022) 3 hores
+Acabat el dialog visualitzar, no està ben fet visualment encara, arreglat problemes amb el HashMap de les descripcions. Afegit border als labels de les imatges i centrat si son imatges en vertical.
