@@ -34,3 +34,6 @@ Afegir per escriure i llegir comentaris, afegit una previsualització de l'espai
 
 ## Àngel (04/01/2022) 3 hores
 Acabat el dialog visualitzar, no està ben fet visualment encara, arreglat problemes amb el HashMap de les descripcions. Afegit border als labels de les imatges i centrat si son imatges en vertical.
+
+## Àngel (05/01/2022, 06/01/2022) total 6 hores:
+Realitzat el panel modify, creant les queries per a modificar un espai i eliminar imatges. També implementant el visible, fent que el read només mostri els espais visibles. L'admin té un botó per veure els que no son visibles també. Creat un botó modify al read (només visible també per als admins) per a fer focus al panel modify amb el registre de l'espai seleccionat.
