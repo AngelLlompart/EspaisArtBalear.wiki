@@ -1,0 +1,1 @@
+Crear el Forgot Password i ferlo funcional perque envi el correu al destinatari. Vaig tenir problemes amb el Protocol, pero ho vaig solucionar afegint aquesta linea: System.setProperty("mail.smtp.ssl.protocols", "TLSv1.2"); //Solucionar el error de protocol "Canvia el protocol del meu sistema".
