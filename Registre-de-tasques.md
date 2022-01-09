@@ -40,3 +40,6 @@ Realitzat el panel modify, creant les queries per a modificar un espai i elimina
 
 ## Àngel (07/01/2022) total 2 hores:
 Realitzar la cerca segons el registre o segons municipi.
+
+## Àngel (09/01/2022) 4.5 hores:
+Creat el dialog per a veure les dades d'usuari, he hagut de canviar dades de base de dades i del visualitzar ja que teniem el username com a pk. He posat el email com a pk ara. Creat 3 dialogs més, un per a modificar la contrasenya, un altra per a modificar el username i l'altra per confirmar el borrar el usuari.
