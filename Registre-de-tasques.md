@@ -45,10 +45,12 @@ Realitzar la cerca segons el registre o segons municipi.
 Creat el dialog per a veure les dades d'usuari, he hagut de canviar dades de base de dades i del visualitzar ja que teniem el username com a pk. He posat el email com a pk ara. Creat 3 dialogs més, un per a modificar la contrasenya, un altra per a modificar el username i l'altra per confirmar el borrar el usuari.
 
 ## Joan Andreu (02/12/2021) 3 hores:
+Tots els comentaris estan basats en els commits que he anat fent.
+
 Crear el Forgot Password i ferlo funcional perque envi el correu al destinatari. Vaig tenir problemes amb el Protocol, pero ho vaig solucionar afegint aquesta linea: System.setProperty("mail.smtp.ssl.protocols", "TLSv1.2"); //Solucionar el error de protocol "Canvia el protocol del meu sistema".
 
 ## Joan Andreu (07/12/2021) 1 hora:
-Canviar un petit fallo al User. Tots els comentaris estan basats en els commits que he enat fent.
+Canviar un petit fallo al User. 
 
 ## Joan Andreu (16/12/2021) 2 Hores:
 Arreglar errors i fer funcional i practica la clase ForgotPassword, millora-lo esteticament. 
