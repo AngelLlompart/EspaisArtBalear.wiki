@@ -37,3 +37,6 @@ Acabat el dialog visualitzar, no està ben fet visualment encara, arreglat probl
 
 ## Àngel (05/01/2022, 06/01/2022) total 6 hores:
 Realitzat el panel modify, creant les queries per a modificar un espai i eliminar imatges. També implementant el visible, fent que el read només mostri els espais visibles. L'admin té un botó per veure els que no son visibles també. Creat un botó modify al read (només visible també per als admins) per a fer focus al panel modify amb el registre de l'espai seleccionat.
+
+## Àngel (07/01/2022) total 2 hores:
+Realitzar la cerca segons el registre o segons municipi.
