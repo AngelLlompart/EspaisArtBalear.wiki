@@ -7,6 +7,6 @@ Implementar funcionalitat register:
 
 ## Interficie, hores estimades: 6h
 Estandaritzar interficie:
- - Tots els dialogs secundaris tenen el mateix tamany i els elements estan situats dins el mateix a la mateixa distància.
+ - Tots els dialogs secundaris tenen el mateix tamany i els elements estan situats dins els dialogs a la mateixa distància amb els mateixos marges.
  - Tots els dialogs situats al centre de la pantalla.
  - Colocar tots els elements amb sentit i coherencia dins els JPanels
