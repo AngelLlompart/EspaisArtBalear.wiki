@@ -26,3 +26,6 @@ Realitzar la cerca segons el registre o segons municipi.
 
 ## Àngel (09/01/2022) 4.5 hores:
 Creat el dialog per a veure les dades d'usuari, he hagut de canviar dades de base de dades i del visualitzar ja que teniem el username com a pk. He posat el email com a pk ara. Creat 3 dialogs més, un per a modificar la contrasenya, un altra per a modificar el username i l'altra per confirmar el borrar el usuari.
+
+## Àngel (10/01/2022, 11/01/2022) 3 hores:
+Control d'errors del modify, canviar noms de dialogs (posant Dialog al final de cada) i de Visualitzar a EspaiDetails i netejar azure i la database d'imatges i espais incomplets.
