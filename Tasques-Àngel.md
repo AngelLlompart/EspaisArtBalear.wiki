@@ -29,3 +29,23 @@ Creat el dialog per a veure les dades d'usuari, he hagut de canviar dades de bas
 
 ## Àngel (10/01/2022, 11/01/2022) 3 hores:
 Control d'errors del modify, canviar noms de dialogs (posant Dialog al final de cada) i de Visualitzar a EspaiDetails i netejar azure i la database d'imatges i espais incomplets.
+
+TODO:
+* Ficar boto "visualitza" i boto "cercar" en read - fet
+* Posar control d'errors + acabar el insert - fet
+* Acabar de modificar base de dades, llevar taula intermitja i realitzar connexio 1 a n, 1 a espais i n a imatges - fet
+* Canviar array de blobs per array de la classe imatge on espai = x - fet
+* Fer control d'error imatges, no pots insertar fins que no estigui tot complet i a part fer que no s'afegeixin fins que no fiqui insert o que es borrin si es tanca sessio i no s'ha ficat enter - he acabat fent la segona opció - fet
+* Controlar si la imatge ja existex - fet
+* Controlar que nomes siguin jpg - fet
+* Control de emails i errors en el insert - fet
+* Afegir poder llevar la imatge de la llista que s'introduira - fet
+* Dry download - fet
+* Btn clear en insert i modify - fet
+* Btn modify en read per fer focus al pnlmidify - fet
+* Revisar quan ho pugi lo de confirm i posar lo de encriptar en login - fet
+* Només borrar les imatges en modify quan s'apreti el boto de modificar, per tant ficarles a una llista - fet
+* Borrar les que no s'han afegit amb el clear o al tancar igual que insert - fet
+* Falta tambe boto modify que guardi els canvis i posar les querys amb visible = true - fet
+* Intentar canviar nom al blob images al insertarla - cancelat
+* Retocar els exemples existents de espais i usuaris, retocar el XonfirmPassword per a que encripti contrasenya i el login també, canviar contrasenyes dels usuaris - fet
