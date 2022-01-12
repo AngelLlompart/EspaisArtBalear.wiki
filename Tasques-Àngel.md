@@ -1,4 +1,4 @@
-# TODO:
+# TODO
 * Ficar boto "visualitza" i boto "cercar" en read - fet
 * Posar control d'errors + acabar el insert - fet
 * Acabar de modificar base de dades, llevar taula intermitja i realitzar connexio 1 a n, 1 a espais i n a imatges - fet
