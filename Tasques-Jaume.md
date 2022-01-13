@@ -7,6 +7,10 @@ Implementar funcionalitat register:
 
 ## Interficie, hores estimades: 6h
 Estandaritzar interficie:
- - Tots els dialogs secundaris tenen el mateix tamany i els elements estan situats dins els dialogs a la mateixa distància amb els mateixos marges.
+ - Tots els dialogs secundaris tenen el mateix tamany i els elements estan situats a la mateixa distància i amb els mateixos marges.
  - Tots els dialogs situats al centre de la pantalla.
- - Colocar tots els elements amb sentit i coherencia dins els JPanels
+ - Colocar tots els elements amb sentit i coherencia dins els JPanels.
+
+## Documentació, hores estimades: 3h
+Dissenyar UI Diagram:
+ - Dissenyar la interficie gràfica de cada Dialog, amb un ordre coherent i que sigui amigable per l'usuari.
